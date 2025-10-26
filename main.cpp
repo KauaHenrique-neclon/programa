@@ -127,8 +127,7 @@ private:
             return;
         }
 
-        if (autenticar_usuario(nome,senha))
-        {
+        if (autenticar_usuario(nome,senha)){
             nana::msgbox m(janela_, "Sucesso");
             m.icon(m.icon_information);
             m << "Login realizado com sucesso!";

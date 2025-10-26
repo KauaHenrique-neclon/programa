@@ -22,9 +22,10 @@ private:
     void setup_window();
     void setup_widgets();
     void setup_layout();
+    void setup_events();
 };
 
-// Função utilitária para chamar o menu
+// Função para chamar o menu
 int chamandoMenu();
 
 #endif // MENU_FORM_HPP
